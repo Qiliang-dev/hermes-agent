@@ -4,6 +4,24 @@ Instructions for AI coding assistants and developers working on the hermes-agent
 
 **Never give up on the right solution.**
 
+## Persistent Jira Output Preferences
+
+- In Jira tables, use only the issue ID (for example, `IDCEVODEV-1117341`);
+  never include the full Jira URL.
+- Do not repeat an issue title when the observation or question already states
+  the same information. Keep the issue column limited to the ID.
+- Keep Jira tables concise and directly copyable as Jira wiki markup.
+- Whenever the user asks for a Test Doku or Jira table, always return the raw,
+  directly pasteable Jira wiki markup inside a code block (for example,
+  `||No.||Testcase ID||Testcase||`). Do not substitute a rendered Markdown
+  table.
+- Every Jira/Test Doku table must include an ordinal-number column as its first
+  column. Start numbering at `1` within each independent table unless a more
+  specific continuous-numbering rule applies.
+- In every **Aborted** table, prefix each testcase ID with one continuous
+  ordinal number across the complete Test Doku, including entries separated
+  into different reason groups.
+
 ## What Hermes Is
 
 Hermes is a personal AI agent that runs the same agent core across a CLI, a
